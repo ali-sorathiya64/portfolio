@@ -77,17 +77,16 @@ export const DATA: DataType = {
     "Neon DB",
     "Vector DB",
     "Pinecone",
-    "S3-compatible Storage",
-    "Cloudinary",
+    "S3-compatible Storage"
   ],
 },
     {
       category: "AI / Gen AI",
-      items: ["Gen AI", "RAG", "LangChain", "LanGraph", "MCP", "Tool Calling", "LLM Integration", "Claude"],
+      items: ["Gen AI", "RAG", "LangChain", "LangGraph", "MCP", "Tool-calling", "LLM Integration", "Claude"],
     },
     {
       category: "DevOps & Cloud",
-      items: ["Docker", "Docker Compose", "GitHub Actions", "CI/CD", "AWS", "Nginx"],
+      items: ["Docker", "Docker Compose", "AWS", "Nginx","GitHub Actions", "CI/CD"],
     },
      {
       category: "Blockchain",
@@ -437,6 +436,7 @@ export const DATA: DataType = {
         "PostgreSQL",
         "Neon DB",
         "Docker",
+        "DTO Validation",
         "Swagger",
       ],
       links: [
