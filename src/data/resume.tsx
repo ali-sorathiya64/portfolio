@@ -366,7 +366,7 @@ export const DATA: DataType = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "/workflow.jpg",
+      image: "/workflow.png",
     },
     {
       title: "AI Refund Agent – Agentic Gmail Automation",
