@@ -100,7 +100,7 @@ export const DATA: DataType = {
     },
     {
       category: "Languages",
-      items: ["C", "Java", "JavaScript", "TypeScript", "SQL"],
+      items: ["C", "Java", "JavaScript", "TypeScript", "Python", "SQL"],
     },
     {
       category: "API & Docs",
@@ -115,7 +115,7 @@ export const DATA: DataType = {
       items: ["React.js", "Tailwind CSS", "Shadcn/UI", "Prebuilt UI", "Clerk" ],
     },
   ],
-  resumeUrl: "/sa-resume.pdf",
+  resumeUrl: "/as-resume.pdf",
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
@@ -194,7 +194,7 @@ export const DATA: DataType = {
   projects: [
     {
       title: "TaskFlow – Event-Driven Microservices Backend",
-      dates: "2026",
+      dates: "Oct 2026",
       active: true,
       description:
         "An event-driven task-management backend built with six TypeScript microservices (Gateway, Auth, Task, Media, Workflow, AI) in an npm-workspaces monorepo. The API Gateway handles JWT verification, RBAC, and rate limiting, and internal services accept only gateway-verified requests. Kafka producers and a consumer build a per-task activity timeline, Redis cache-aside with invalidation speeds up task reads, and media uploads go to S3-compatible storage. An AI service summarizes tasks from their event timelines using OpenRouter. Containerized with Docker Compose and validated by GitHub Actions CI for type-checks and Docker builds.",
@@ -222,10 +222,37 @@ export const DATA: DataType = {
       ],
       image: "/taskflow-microservices.png",
     },
+    {
+      title: "MCP-Agent – AI-Powered Automation Suite",
+      href: "",
+      dates: "Nov 2026",
+      active: true,
+      description:
+        "An AI-powered job tracking system that allows users to manage a database using plain English instead of traditional UI forms. Built a custom Model Context Protocol (MCP) server exposing 8 tools (CRUD + Interview scheduling), enabling seamless integration with AI desktop apps like Claude. Engineered a LangGraph agent using Groq (Llama 3.3) with MemorySaver for context-aware natural language processing. Additionally developed autonomous background agents using Cron jobs to trigger external API alerts (Discord) and auto-schedule events (Google Calendar).",
+      technologies: [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "LangGraph",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Docker",
+        "Groq API",
+        "Cron",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/ali-sorathiya64/job-pilot-mcp",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/mcp.png",
+    },
      {
       title: "JoinEazy — Student & Assignment Management",
       href: "",
-      dates: "2026",
+      dates: "Sept 2026",
       active: true,
       description:
         "Full-stack platform for managing students, groups, and assignments with role-based access for admins and students. Built with JWT authentication, group management, assignment-to-group mapping, two-step submission, and progress tracking. Added an assignment-specific AI assistant using LangChain + Pinecone that indexes assignments and answers questions using their content. Documented APIs with Swagger and set up Docker Compose for consistent local and deployed environments.",
