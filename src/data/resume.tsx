@@ -154,7 +154,19 @@ export const DATA: DataType = {
     },
   },
 
-  work: [
+   work: [
+   {
+  company: "Govinix Software Solutions",
+  href: "https://govinixsoftwaresolution.com",
+  badges: ["Full-time"],
+  location: "Nagercoil, Tamil Nadu / Remote",
+  title: "Software Engineer",
+  logoUrl: "/govinix-logo.jpg",
+  start: "Dec 2026",
+  end: "Present",
+  description:
+    "Working on software development, API integration, and mobile application development. Reviewing existing systems and understanding application workflows while contributing to ongoing development tasks.",
+},
     {
       company: "MSMindLabs",
       href: "",
