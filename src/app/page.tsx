@@ -114,7 +114,7 @@ export default function Page() {
                 subtitle={work.title}
                 href={work.href}
                 badges={work.badges}
-                period={`${work.start} ${work.end}`}
+                period={`${work.start} - ${work.end}`}
                 description={work.description}
               />
             </BlurFade>
