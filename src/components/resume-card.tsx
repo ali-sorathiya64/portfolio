@@ -55,17 +55,17 @@ export const ResumeCard = ({
             <AvatarFallback>{altText[0]}</AvatarFallback>
           </Avatar>
         </div>
-        <div className="flex-grow ml-4 items-center flex-col group">
+        <div className="flex-grow min-w-0 ml-4 items-center flex-col group">
           <CardHeader>
-            <div className="flex items-center justify-between gap-x-2 text-base">
-              <h3 className="inline-flex items-center justify-center font-semibold leading-none text-xs sm:text-sm">
-                {title}
+            <div className="flex items-start justify-between gap-x-2 text-base">
+              <h3 className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 font-semibold leading-tight text-xs sm:text-sm">
+                <span>{title}</span>
                 {badges && badges.length > 0 && (
-                  <span className="ml-2 inline-flex gap-x-1">
+                  <span className="inline-flex flex-wrap gap-1">
                     {badges.map((badge, index) => (
                       <Badge
                         variant="secondary"
-                        className="align-middle text-xs"
+                        className="whitespace-nowrap px-2 py-0 text-[10px] sm:text-xs"
                         key={index}
                       >
                         {badge}
@@ -80,7 +80,7 @@ export const ResumeCard = ({
                   )}
                 />
               </h3>
-              <div className="text-xs sm:text-sm tabular-nums text-muted-foreground text-right">
+              <div className="shrink-0 whitespace-nowrap text-[11px] sm:text-sm tabular-nums text-muted-foreground text-right">
                 {period}
               </div>
             </div>
