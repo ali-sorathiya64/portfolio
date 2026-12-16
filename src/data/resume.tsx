@@ -158,7 +158,7 @@ export const DATA: DataType = {
    {
   company: "Govinix Software Solutions",
   href: "https://govinixsoftwaresolution.com",
-  badges: ["Current"],
+  badges: ["Full-Time"],
   location: "Nagercoil, Tamil Nadu / Remote",
   title: "Software Engineer",
   logoUrl: "/govinix-logo.jpg",
