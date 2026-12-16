@@ -65,7 +65,8 @@ export const DATA: DataType = {
         "System Design",
         "RabbitMQ",
         "Kafka",
-        "Drizzle"
+        "Drizzle",
+        "Prisma"
       ],
     },
     {
