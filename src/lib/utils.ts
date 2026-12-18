@@ -11,7 +11,7 @@ export function formatDate(date: string) {
 
   
   if (isNaN(targetDate.getTime())) {
-    return ""; // Returns empty string for invalid dates
+    return ""; 
   }
 
   const year = targetDate.getFullYear();
