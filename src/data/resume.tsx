@@ -251,7 +251,7 @@ export const DATA: DataType = {
         "Drizzle ORM",
         "Docker",
         "Groq API",
-        "Cron.js",
+        "Cron",
       ],
       links: [
         {
