@@ -200,7 +200,7 @@ export const DATA: DataType = {
       degree: "Bachelor of Computer Application",
       logoUrl: "/logo0.png",
       start: "July 2023",
-      end: "April 2026",
+      end: "May 2026",
     },
   ],
 
