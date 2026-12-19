@@ -62,7 +62,7 @@ export const DATA: DataType = {
         "NestJS",
         "Spring Boot",
         "REST APIs",
-        "System Design(HLD)",
+        "System Design(HLD+LLD)",
         "RabbitMQ",
         "Kafka",
         "Drizzle",
