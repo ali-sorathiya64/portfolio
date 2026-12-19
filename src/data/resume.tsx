@@ -65,7 +65,7 @@ export const DATA: DataType = {
         "System Design(HLD+LLD)",
         "RabbitMQ",
         "Kafka",
-        "Drizzle ORM",
+        "Drizzle",
         "Prisma"
       ],
     },
