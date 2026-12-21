@@ -78,7 +78,7 @@ export const DATA: DataType = {
     "Neon DB",
     "Vector DB",
     "Pinecone",
-    "Neon - S3-compatible Storage"
+    "S3-compatible Storage"
   ],
 },
     {
