@@ -62,7 +62,7 @@ export const DATA: DataType = {
         "NestJS",
         "Spring Boot",
         "REST APIs",
-        "System Design",
+        "System Design(HLD+LLD)",
         "RabbitMQ",
         "Kafka",
         "Drizzle",
@@ -92,7 +92,7 @@ export const DATA: DataType = {
      {
       category: "Blockchain",
       items: [
-        "viem.js",
+        "viem",
         "EVM Event Indexing",
         "Uniswap V3/V4",
         "RPC Resilience",
@@ -158,7 +158,7 @@ export const DATA: DataType = {
    {
   company: "Govinix Software Solutions",
   href: "https://govinixsoftwaresolution.com",
-  badges: ["Full-time"],
+  badges: ["Full-Time"],
   location: "Nagercoil, Tamil Nadu / Remote",
   title: "Software Engineer",
   logoUrl: "/govinix-logo.jpg",
@@ -200,7 +200,7 @@ export const DATA: DataType = {
       degree: "Bachelor of Computer Application",
       logoUrl: "/logo0.png",
       start: "July 2023",
-      end: "April 2026",
+      end: "May 2026",
     },
   ],
 
