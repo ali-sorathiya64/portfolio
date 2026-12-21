@@ -19,6 +19,7 @@ interface ResumeCardProps {
   period: string;
   description?: string;
 }
+
 export const ResumeCard = ({
   logoUrl,
   altText,
@@ -55,52 +56,55 @@ export const ResumeCard = ({
             <AvatarFallback>{altText[0]}</AvatarFallback>
           </Avatar>
         </div>
-        <div className="flex-grow min-w-0 ml-4 items-center flex-col group">
+        <div className="flex-grow min-w-0 ml-4 flex-col group">
           <CardHeader>
-            <div className="flex items-start justify-between gap-x-2 text-base">
-              <h3 className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 font-semibold leading-tight text-xs sm:text-sm">
+            <div className="grid grid-cols-1 gap-y-1 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-x-3">
+              <h3 className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold leading-5 sm:text-sm">
                 <span>{title}</span>
-                {badges && badges.length > 0 && (
-                  <span className="inline-flex flex-wrap gap-1">
-                    {badges.map((badge, index) => (
-                      <Badge
-                        variant="secondary"
-                        className="whitespace-nowrap px-2 py-0 text-[10px] sm:text-xs"
-                        key={index}
-                      >
-                        {badge}
-                      </Badge>
-                    ))}
-                  </span>
-                )}
-                <ChevronRightIcon
-                  className={cn(
-                    "size-4 translate-x-0 transform opacity-0 transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:opacity-100",
-                    isExpanded ? "rotate-90" : "rotate-0"
+                <span className="inline-flex items-center gap-1">
+                  {badges?.map((badge) => (
+                    <Badge
+                      key={badge}
+                      variant="secondary"
+                      className="inline-flex h-5 items-center whitespace-nowrap px-2 py-0 text-[10px] leading-none sm:text-xs"
+                    >
+                      {badge}
+                    </Badge>
+                  ))}
+                  {description && (
+                    <ChevronRightIcon
+                      className={cn(
+                        "size-4 shrink-0 opacity-100 transition-all duration-300 ease-out sm:opacity-0 sm:group-hover:translate-x-1 sm:group-hover:opacity-100",
+                        isExpanded ? "rotate-90" : "rotate-0"
+                      )}
+                    />
                   )}
-                />
+                </span>
               </h3>
-              <div className="shrink-0 whitespace-nowrap text-[11px] sm:text-sm tabular-nums text-muted-foreground text-right">
+
+              {subtitle && (
+                <div className="font-sans text-xs sm:col-start-1">
+                  {subtitle}
+                </div>
+              )}
+
+              <div className="text-[11px] leading-5 tabular-nums text-muted-foreground sm:col-start-2 sm:row-start-1 sm:whitespace-nowrap sm:text-right sm:text-sm">
                 {period}
               </div>
             </div>
-            {subtitle && <div className="font-sans text-xs">{subtitle}</div>}
           </CardHeader>
+
           {description && (
             <motion.div
               initial={{ opacity: 0, height: 0 }}
               animate={{
                 opacity: isExpanded ? 1 : 0,
-
                 height: isExpanded ? "auto" : 0,
               }}
-              transition={{
-                duration: 0.7,
-                ease: [0.16, 1, 0.3, 1],
-              }}
-              className="mt-2 text-xs sm:text-sm"
+              transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+              className="overflow-hidden text-xs sm:text-sm"
             >
-              {description}
+              <div className="pt-2">{description}</div>
             </motion.div>
           )}
         </div>
